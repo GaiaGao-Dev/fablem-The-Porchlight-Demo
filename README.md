@@ -1,5 +1,7 @@
 # Fablem — The Porch Light (demo)
 
+**▶ Play / 开始玩: https://gaiagao-dev.github.io/fablem-The-Porchlight-Demo/**
+
 A short interactive scene: one rainy night on a porch. Play it in a phone browser held upright, or on a desktop, with
 the sound on. It loads about 30 MB as you go.
 
